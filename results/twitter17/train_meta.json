@@ -1,0 +1,182 @@
+{
+ "trace": "trace.bin",
+ "summary": {
+  "requests": 10000000,
+  "objects": 407279,
+  "windows": 400,
+  "window": 25000,
+  "once_frac": 0.4796098006526239,
+  "footprint_bytes": 187777312
+ },
+ "train_windows": [
+  0,
+  120
+ ],
+ "val_windows": [
+  120,
+  160
+ ],
+ "hidden": 32,
+ "epochs": 12,
+ "n_seq": 150000,
+ "device": "cpu",
+ "train_seconds": 364.4,
+ "pa_train_seconds": 372.8,
+ "history": [
+  {
+   "epoch": 1,
+   "train_loss": 0.5963307312040618,
+   "val_loss": 0.49125000834465027,
+   "val_count_mse": 0.06323007494211197,
+   "val_reuse_bce": 0.8560398817062378
+  },
+  {
+   "epoch": 2,
+   "train_loss": 0.47649987041950226,
+   "val_loss": 0.4744565486907959,
+   "val_count_mse": 0.05472581088542938,
+   "val_reuse_bce": 0.8394614458084106
+  },
+  {
+   "epoch": 3,
+   "train_loss": 0.46891933498960553,
+   "val_loss": 0.46914276480674744,
+   "val_count_mse": 0.05282100662589073,
+   "val_reuse_bce": 0.8326435089111328
+  },
+  {
+   "epoch": 4,
+   "train_loss": 0.4660074132861513,
+   "val_loss": 0.46734723448753357,
+   "val_count_mse": 0.052648160606622696,
+   "val_reuse_bce": 0.8293981552124023
+  },
+  {
+   "epoch": 5,
+   "train_loss": 0.4639737466067979,
+   "val_loss": 0.464883029460907,
+   "val_count_mse": 0.05228079855442047,
+   "val_reuse_bce": 0.8252044916152954
+  },
+  {
+   "epoch": 6,
+   "train_loss": 0.46310228967305384,
+   "val_loss": 0.4640898108482361,
+   "val_count_mse": 0.05197835713624954,
+   "val_reuse_bce": 0.8242229223251343
+  },
+  {
+   "epoch": 7,
+   "train_loss": 0.462404084928108,
+   "val_loss": 0.46370336413383484,
+   "val_count_mse": 0.05180089548230171,
+   "val_reuse_bce": 0.8238049149513245
+  },
+  {
+   "epoch": 8,
+   "train_loss": 0.4622149250724099,
+   "val_loss": 0.4634183645248413,
+   "val_count_mse": 0.05164378136396408,
+   "val_reuse_bce": 0.8235491514205933
+  },
+  {
+   "epoch": 9,
+   "train_loss": 0.4618426376219952,
+   "val_loss": 0.463107168674469,
+   "val_count_mse": 0.051566459238529205,
+   "val_reuse_bce": 0.8230814337730408
+  },
+  {
+   "epoch": 10,
+   "train_loss": 0.4616076119921424,
+   "val_loss": 0.46290481090545654,
+   "val_count_mse": 0.05149313807487488,
+   "val_reuse_bce": 0.8228233456611633
+  },
+  {
+   "epoch": 11,
+   "train_loss": 0.4615008262070743,
+   "val_loss": 0.4628142714500427,
+   "val_count_mse": 0.05148382484912872,
+   "val_reuse_bce": 0.8226609230041504
+  },
+  {
+   "epoch": 12,
+   "train_loss": 0.4614491358850942,
+   "val_loss": 0.46279826760292053,
+   "val_count_mse": 0.05146876350045204,
+   "val_reuse_bce": 0.8226590156555176
+  }
+ ],
+ "validation": {
+  "active": {
+   "gru_cnt": {
+    "spearman_next_count": 0.6981535860263536,
+    "auc_reuse16": 0.9117543946009338
+   },
+   "gru_re4": {
+    "spearman_next_count": 0.6931661842871961,
+    "auc_reuse16": 0.9275273431753603
+   },
+   "gru_re16": {
+    "spearman_next_count": 0.6894813976022031,
+    "auc_reuse16": 0.9323993859510933
+   },
+   "last_count": {
+    "spearman_next_count": 0.5718216074700848,
+    "auc_reuse16": 0.6699850018778754
+   },
+   "cum_count": {
+    "spearman_next_count": 0.6781067432340766,
+    "auc_reuse16": 0.9330402951952147
+   },
+   "ewma_fast": {
+    "spearman_next_count": 0.6916297623785277,
+    "auc_reuse16": 0.9088896393588447
+   },
+   "ewma_slow": {
+    "spearman_next_count": 0.6991046593829017,
+    "auc_reuse16": 0.9318274544285722
+   },
+   "recency": {
+    "spearman_next_count": NaN,
+    "auc_reuse16": 0.49999999939895484
+   }
+  },
+  "recent16": {
+   "gru_cnt": {
+    "spearman_next_count": 0.4389782458018192,
+    "auc_reuse16": 0.8625198781428947
+   },
+   "gru_re4": {
+    "spearman_next_count": 0.43942825176324884,
+    "auc_reuse16": 0.8691253679697547
+   },
+   "gru_re16": {
+    "spearman_next_count": 0.4389125891542403,
+    "auc_reuse16": 0.8728595049001249
+   },
+   "last_count": {
+    "spearman_next_count": 0.37579521854048253,
+    "auc_reuse16": 0.5964097909792151
+   },
+   "cum_count": {
+    "spearman_next_count": 0.4335037201768252,
+    "auc_reuse16": 0.8792762149868016
+   },
+   "ewma_fast": {
+    "spearman_next_count": 0.39640636177949584,
+    "auc_reuse16": 0.7535989394858648
+   },
+   "ewma_slow": {
+    "spearman_next_count": 0.4368652048658176,
+    "auc_reuse16": 0.8559730914669998
+   },
+   "recency": {
+    "spearman_next_count": 0.31964560944573406,
+    "auc_reuse16": 0.6888584871694474
+   }
+  }
+ },
+ "window": 25000
+}

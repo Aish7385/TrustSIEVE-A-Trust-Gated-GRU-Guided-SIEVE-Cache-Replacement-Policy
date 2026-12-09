@@ -1,0 +1,11 @@
+GRU weights (gru_weights.npz). A .npz file is a zip of NumPy arrays, so it cannot be opened by double-clicking.
+These are the arrays inside it:
+
+  W_ih     shape (96, 6)   min -0.955  max +1.034
+  W_hh     shape (96, 32)   min -1.066  max +1.001
+  b_ih     shape (96,)   min -0.725  max +0.351
+  b_hh     shape (96,)   min -0.611  max +0.356
+  W_out    shape (3, 32)   min -0.435  max +0.520
+  b_out    shape (3,)   min -0.274  max -0.003
+
+Load it in Python:   import numpy as np; w = np.load('gru_weights.npz'); print(w.files)
